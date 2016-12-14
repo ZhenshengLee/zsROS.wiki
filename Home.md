@@ -19,6 +19,8 @@ sudo apt install ros-kinetic-lms1xx
 ```
 ### 安装ARIA-1.9.2
 
+* [下载地址](http://robots.mobilerobots.com/wiki/ARIA )
+
 ``` shell
 sudo dpkg -i libaria*
 ```
