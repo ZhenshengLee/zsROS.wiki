@@ -12,7 +12,8 @@
  
 ```shell
 sudo apt install libsdl1.2-dev libsdl-image1.2-dev
-sudo apt install ros-kinetic-move-base
+sudo apt install ros-kinetic-navigation
+sudo apt install ros-kinetic-rosbridge-suite
 sudo apt install ros-kinetic-freenect-stack ros-kinetic-openni* libfreenect-dev ros-kinetic-serial
 sudo apt install ros-kinetic-joy-listener ros-kinetic-joy-teleop ros-kinetic-teleop-tools ros-kinetic-teleop-twist-joy ros-kinetic-teleop-twist-keyboard
 sudo apt install ros-kinetic-lms1xx
