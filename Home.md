@@ -32,34 +32,19 @@ catkin_make
 ### bashrc文件配置
 
 ```shell
-source /opt/ros/indigo/setup.bash
-export EDITOR='subl'
-# source /home/zs/Downloads/TestingPackages/sim_ws/devel/setup.bash
-
-# For multipule machine name resolution
-# export ROS_IP=10.0.126.2
-# export ROS_MASTER_URI=http://10.0.126.3:11311
-
-# for new msg build
-# (deprecated with rosbuild and be replaced with catkin)
-#export ROS_PACKAGE_PATH=~/Documents/zsProjects/zsP3AT/zsROS_ws/:${ROS_PACKAGE_PATH}
-#export ROS_WORKSPACE=~/Documents/zsProjects/zsP3AT/zsROS_ws/
-
-# ROS 3dSimuation_ws
-#export ROS_PACKAGE_PATH=/home/zs/Documents/zsProjects/zsP3AT/zssim_ws:${ROS_PACKAGE_PATH}
-#export ROS_WORKSPACE=/home/zs/Documents/zsProjects/zsP3AT/zssim_ws/
-
-# ROS Testing Packages
-export ROS_WORKSPACE=/home/zs/Downloads/TestingPackages/sim_ws
-export ROS_PACKAGE_PATH=${ROS_WORKSPACE}:${ROS_PACKAGE_PATH}
-
-# to find the new executable, you have to update the config and source the setup.bash in your catkin_ws
-# If you are using catkin, make sure you have sourced your workspace's setup.sh file after calling catkin_make but before trying to use your applications:
-
-source ${ROS_WORKSPACE}/devel/setup.bash
-
-# For usimg mobildrobots software
+# P3AT
 alias MobileSim="/usr/local/MobileSim/MobileSim"
+
+# ROS
+source /opt/ros/kinetic/setup.bash
+export ROS_WORKSPACE=/home/zs/catkin_ws
+export ROS_PACKAGE_PATH=${ROS_WORKSPACE}:${ROS_PACKAGE_PATH}
+source ${ROS_WORKSPACE}/devel/setup.bash
+export ROS_IP=192.168.1.117
+# current machine
+# export ROS_MASTER_URI=http://192.168.1.117:11311
+# remote machine
+# export ROS_MASTER_URI=http://192.168.1.134:11311
 ```
 
 ### 模拟器上使用
