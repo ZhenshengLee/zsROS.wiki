@@ -33,6 +33,8 @@ catkin_make
 
 ### bashrc文件配置
 
+* 仅为示例
+
 ```shell
 # P3AT
 alias MobileSim="/usr/local/MobileSim/MobileSim"
