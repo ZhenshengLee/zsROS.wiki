@@ -51,6 +51,8 @@ export ROS_IP=192.168.1.117
 # export ROS_MASTER_URI=http://192.168.1.134:11311
 ```
 
+## 使用
+
 ### 模拟器上使用
 
 ```shell
@@ -91,4 +93,6 @@ roslaunch zs_launch_files zs_move_base_ex.launch
 roslaunch zs_launch_files zs_proxy.launch
 ```
 
-### 运行前请确定网络地址
+## 程序学习
+
+* [ROS wiki](https://wiki.ros.org)
